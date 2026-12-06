@@ -74,6 +74,20 @@
         "textarea",
         "div[contenteditable='true']"
       ]
+    },
+    {
+      "name": "Muse",
+      "host": "muse.ai",
+      "selectors": [
+        "[data-message-item]",
+        ".prose",
+        "p.whitespace-pre-wrap"
+      ],
+      "inputSelectors": [
+        "textarea[data-hatch-composer-prehydration-input=\"true\"]",
+        "textarea",
+        "div[contenteditable='true']"
+      ]
     }
   ]
 }
