@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "GeekRTL",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Right-to-left fix for Persian and Arabic text on AI chat platforms. By GeekMani.",
   "icons": {
     "16": "icons/geekrtl-icon-16.png",
@@ -36,7 +36,8 @@
         "https://chat.deepseek.com/*",
         "https://gemini.google.com/*",
         "https://copilot.microsoft.com/*",
-        "https://grok.com/*"
+        "https://grok.com/*",
+        "https://muse.ai/*"
       ]
     }
   ],
@@ -49,16 +50,16 @@
         "https://chat.deepseek.com/*",
         "https://gemini.google.com/*",
         "https://copilot.microsoft.com/*",
-        "https://grok.com/*"
+        "https://grok.com/*",
+        "https://muse.ai/*"
       ],
       "js": [
-        "content/rtl-fixer.js"
+        "content/content.js"
       ],
       "css": [
-        "content/styles.css"
+        "css/content.css"
       ],
       "run_at": "document_idle"
     }
-  ],
-  "homepage_url": "https://github.com/mani-imani/GeekRTL"
+  ]
 }
