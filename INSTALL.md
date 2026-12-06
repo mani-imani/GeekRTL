@@ -35,7 +35,7 @@ chrome://extensions/
 
 ## ۶. استفاده
 یکی از سایت‌های پشتیبانی‌شده را باز کنید و فارسی بنویسید:
-<bdi>Claude · ChatGPT · DeepSeek · Gemini · Copilot · Grok</bdi>
+<bdi>Claude · ChatGPT · DeepSeek · Gemini · Copilot · Grok · Muse</bdi>
 
 پنجره‌ی افزونه نشان می‌دهد که روی صفحه‌ی فعلی فعال است یا نه، و کلید روشن و خاموش و انتخاب پوسته را دارد.
 

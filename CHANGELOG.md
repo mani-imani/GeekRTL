@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.1.1 · Dec 2026
+- Fixed: the extension failed to load because `manifest.json` pointed to `content/content.js` and `css/content.css`; it now points to `content/rtl-fixer.js` and `content/styles.css`.
+- Fixed: broken HTML in the product pages (Muse chip and footer version).
+- Muse added to the install guide.
+
 ## v2.1.0 · Dec 2026
 - Added Muse (muse.ai) support: assistant messages (.prose), user messages (p.whitespace-pre-wrap), and the composer textarea.
 - No other behaviour changed.

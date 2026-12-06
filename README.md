@@ -8,7 +8,7 @@
 <p align="center" dir="rtl">افزونه‌ی کروم برای نمایش درست و راست‌به‌چپ متن فارسی و عربی در چت‌بات‌های هوش مصنوعی.</p>
 
 <p align="center"><a href="https://mani-imani.github.io/GeekRTL/"><b>mani-imani.github.io/GeekRTL</b></a></p>
-<p align="center"><a href="#english">English</a> · <a href="#فارسی">فارسی</a> · <code>v2.1.0</code></p>
+<p align="center"><a href="#english">English</a> · <a href="#فارسی">فارسی</a> · <code>v2.1.1</code></p>
 
 ---
 
@@ -57,7 +57,7 @@ GeekRTL/
 ```
 
 ### Version
-`v2.1.0` · see [CHANGELOG.md](CHANGELOG.md).
+`v2.1.1` · see [CHANGELOG.md](CHANGELOG.md).
 
 ### License
 MIT, see [LICENSE](LICENSE). Fonts under the SIL OFL; product-page icons from Bootstrap Icons (MIT).
@@ -113,7 +113,7 @@ GeekRTL/
 </div>
 
 ### نسخه
-<code dir="ltr">v2.1.0</code> · تاریخچه در [CHANGELOG.md](CHANGELOG.md).
+<code dir="ltr">v2.1.1</code> · تاریخچه در [CHANGELOG.md](CHANGELOG.md).
 
 ### مجوز
 <bdi>MIT</bdi>؛ فایل [LICENSE](LICENSE) را ببینید. فونت‌ها مجوز <bdi>SIL OFL</bdi> و آیکون‌های صفحه‌ی محصول مجوز <bdi>MIT</bdi> دارند.
