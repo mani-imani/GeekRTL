@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.1.0 · Dec 2026
+- Added Muse (muse.ai) support: assistant messages (.prose), user messages (p.whitespace-pre-wrap), and the composer textarea.
+- No other behaviour changed.
+
 ## v2.0.0 · Nov 2026
 - New look in the GeekMani product family: navy icon with the green cursor, popup built on `geek.css`, light and dark themes with a System / Light / Dark switch, and the "by GeekMani" signature.
 - The popup shows whether the open page is supported and names the platform.
