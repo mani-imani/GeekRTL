@@ -8,7 +8,7 @@
 <p align="center" dir="rtl">افزونه‌ی کروم برای نمایش درست و راست‌به‌چپ متن فارسی و عربی در چت‌بات‌های هوش مصنوعی.</p>
 
 <p align="center"><a href="https://mani-imani.github.io/GeekRTL/"><b>mani-imani.github.io/GeekRTL</b></a></p>
-<p align="center"><a href="#english">English</a> · <a href="#فارسی">فارسی</a> · <code>v2.0.0</code></p>
+<p align="center"><a href="#english">English</a> · <a href="#فارسی">فارسی</a> · <code>v2.1.0</code></p>
 
 ---
 
@@ -17,7 +17,7 @@
 ### What it does
 AI chat platforms show Persian and Arabic answers left-to-right, so lines start on the wrong side and mixed Persian–English text gets jumbled. GeekRTL detects Persian and Arabic text in each message and gives it the right direction, alignment and font. Code blocks stay left-to-right. The prompt box also switches direction as you type.
 
-**Supported platforms:** Claude · ChatGPT · DeepSeek · Gemini · Microsoft Copilot · Grok
+**Supported platforms:** Claude · ChatGPT · DeepSeek · Gemini · Microsoft Copilot · Grok · Muse
 
 ### Install
 GeekRTL is not on the Chrome Web Store yet, so install it in developer mode:
@@ -57,7 +57,7 @@ GeekRTL/
 ```
 
 ### Version
-`v2.0.0` · see [CHANGELOG.md](CHANGELOG.md).
+`v2.1.0` · see [CHANGELOG.md](CHANGELOG.md).
 
 ### License
 MIT, see [LICENSE](LICENSE). Fonts under the SIL OFL; product-page icons from Bootstrap Icons (MIT).
@@ -71,7 +71,7 @@ MIT, see [LICENSE](LICENSE). Fonts under the SIL OFL; product-page icons from Bo
 ### چه کاری می‌کند
 چت‌بات‌های هوش مصنوعی پاسخ‌های فارسی و عربی را چپ‌به‌راست نشان می‌دهند. خط‌ها از سمت اشتباه شروع می‌شوند و متن‌های مخلوط فارسی و انگلیسی به هم می‌ریزند. GeekRTL متن فارسی و عربی هر پیام را تشخیص می‌دهد و جهت، چینش و فونت درست را به آن می‌دهد. بلوک‌های کد چپ‌به‌راست می‌مانند. جهت کادر نوشتن پرامپت هم هم‌زمان با تایپ کردن عوض می‌شود.
 
-**سایت‌های پشتیبانی‌شده:** <bdi>Claude · ChatGPT · DeepSeek · Gemini · Microsoft Copilot · Grok</bdi>
+**سایت‌های پشتیبانی‌شده:** <bdi>Claude · ChatGPT · DeepSeek · Gemini · Microsoft Copilot · Grok · Muse</bdi>
 
 ### نصب
 GeekRTL هنوز در Chrome Web Store منتشر نشده است؛ پس آن را در حالت توسعه‌دهنده نصب کنید:
@@ -113,7 +113,7 @@ GeekRTL/
 </div>
 
 ### نسخه
-<code dir="ltr">v2.0.0</code> · تاریخچه در [CHANGELOG.md](CHANGELOG.md).
+<code dir="ltr">v2.1.0</code> · تاریخچه در [CHANGELOG.md](CHANGELOG.md).
 
 ### مجوز
 <bdi>MIT</bdi>؛ فایل [LICENSE](LICENSE) را ببینید. فونت‌ها مجوز <bdi>SIL OFL</bdi> و آیکون‌های صفحه‌ی محصول مجوز <bdi>MIT</bdi> دارند.
